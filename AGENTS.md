@@ -1,8 +1,10 @@
 # AGENTS.md
 
-Guidance for coding agents in org-dev-env.
+This repo is archived in place. The dev stack lives in
+[podverse/org-shared](https://github.com/podverse/org-shared) under `dev-env/`. Do not add
+commits here.
 
-## What this repo is
+## What this repo was
 
 Local-only tooling that runs Podverse and MetaBoost together: a generated feed corpus, one Node
 server (feeds plus a stand-in Podcast Index API on port 4300), and a Makefile that calls each
